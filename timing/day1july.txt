@@ -1,1 +1,4 @@
-fvbkdfbvkb
+todays task 
+ - got through the devops roadmap and read about some devops tools 
+ -learning about ip addresses, ip ranges , ip protocols 
+ - and learn about urls , how to read it and their protocols 
